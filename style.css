@@ -17,6 +17,45 @@ body {
     line-height: 40px;
 }
 
+.entryRow, .blockersRow, .plansRow {
+    display: flex;
+    width: 400px;
+    justify-content: space-between;
+    border-width: 1px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.entryRow input, .blockersRow input, .plansRow input {
+    flex: 1;
+    margin-right: 10px;
+    padding: 10px;
+    line-height: 20px;
+    border: 2px solid #1a1a1a;
+    border-radius: 5px;
+    color: #1a1a1a;
+}
+
+.entryRow input:focus,
+.blockersRow input:focus,
+.plansRow input:focus {
+    border: 2px solid #22C55E;
+}
+
+.entryRow button, .blockersRow button, .plansRow button {
+    padding: 5px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #22C55E;
+    color: white;
+    font-size: 30px;
+}
+
+.entryRow button:hover, .blockersRow button:hover, .plansRow button:hover {
+    background-color: #1fb154;
+    transition: 0.3s ease;
+}
+
 .topInput{
     position: absolute;
     width: 100%;
@@ -70,7 +109,7 @@ color: #22C55E;
 }
 
 #saveProgress {
-    margin-top: 10px;
+    margin-top: 50px;
     padding-right: 50%;
     display: inline-block;
     font-weight: bold;
@@ -89,6 +128,7 @@ color: #22C55E;
     border: none;
     cursor: pointer;
     margin-right: auto;
+    margin-top: 50px;
 }
 
 #download:hover {
